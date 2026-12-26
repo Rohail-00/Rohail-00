@@ -3,6 +3,7 @@
 Final-year CS student in Rawalpindi. My main project right now is **PakLaw AI**: give it a clause, it searches 20,155 Pakistani law PDFs and quotes the exact section it breaks. The whole AI side runs on one laptop.
 
 Got an internship or something you need built? Email me.
+
 All of my Repositoires are private. 👀
 
 <a href="mailto:rohail2907@gmail.com"><img src="assets/email.svg" width="122" alt="Email me"></a>&nbsp;
